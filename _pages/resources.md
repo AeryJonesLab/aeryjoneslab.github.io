@@ -7,11 +7,20 @@ author_profile: true
 
 {% include base_path %}
 
+## Live Insect Dispenser
+
+![photograph of the assembled dispenser](../images/cricket_dispenser.png)
+
+This protocol describes the preparation and implementation of an automated live insect dispensing system for use in rodent prey-capture experiments. Version 2 will be released in early 2027, including Bonsai, DeepLabCut, and MoSeq integration, complete behavior protocols, representative data, and troubleshooting.
+* [Protocol](https://www.protocols.io/view/automated-live-insect-dispenser-for-studying-prey-kpxpcvpmp)
+* [Build files, Arduino scripts, and parts list](https://github.com/AeryJonesLab/Cricket-Dispenser)
+
+
 ## Chronic Neuropixels in Mice
 
 ![annotated CAD diagram and photo of complete implant assembly](../images/chronic_npx_mouse.png)
 
-Protocols to chronically, recoverably implant single Neuropixels 1.0 probes or dual independent Neuropixels 2.0 probes into mice and record during a freely moving automated (non)match to direction task. Check out [Open Neuroscience](https://open-neuroscience.com/post/chronic_recoverable_neuropixels_in_mice/) for a detailed description.
+Protocols to chronically, recoverably implant single Neuropixels 1.0 probes or dual independent Neuropixels 2.0 probes into mice and record during a freely moving automated (non)match to direction task. Check out [Open Neuroscience](https://open-neuroscience.com/en/post/chronic_recoverable_neuropixels_in_mice/) for a detailed description. We will be releasing a much-improved design in late 2026.
 
 **Protocols**
 * [Full collection](https://dx.doi.org/10.17504/protocols.io.e6nvwjo87lmk/v2)

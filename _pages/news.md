@@ -8,7 +8,15 @@ author_profile: true
 {% include base_path %}
 
 **November 2026**
-* Katie will present at SfN, poster LL7, on Sunday, November 15 8am-12pm.
+
+Two presentations, a protocol, and our first rotation student!
+* Emily presents a poster at the National Acaemdy of Sciences' Frontiers of Science Symposium.
+* Katie presents her first poster at SfN, poster LL7, on Sunday, November 15 8am-12pm.
+* Grace publishes version 1 of her [automated live-insect dispenser on protocols.io](https://www.protocols.io/view/automated-live-insect-dispenser-for-studying-prey-kpxpcvpmp).
+* Emily Thomas joins the lab as our first rotation student. Welcome!
+
+**October 2026**
+* Emily gives her first invited talk as a PI at the University of Delaware.
 
 **September 2026**
 * Emily is featured in The Transmitter's [Liftoff: New Lab Alerts](https://www.thetransmitter.org/liftoff-new-lab-alerts-early-career-neuroscientists/)
@@ -27,7 +35,10 @@ Two papers and a grant!
 * The lab opens.
 
 **November 2025**
-* Emily will present at SfN, poster TT12, on Monday, Nov 17 8am-12pm.
+* Emily presents at SfN, poster TT12, on Monday, Nov 17 8am-12pm.
+
+**October 2025**
+* Emily gives a talk at the NeuroTechnology Symposium at the University of Colorado Anschutz.
 
 **September 2025**
 * Katie will be joining the lab as a postdoc. Welcome!
