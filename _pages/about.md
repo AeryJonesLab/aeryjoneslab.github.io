@@ -12,7 +12,6 @@ carousels:
     - image: /images/carousel/Xmaze_border.gif
     - image: /images/carousel/DREADDS_histology.png
     - image: /images/carousel/implant_assembly_border.gif
-    - image: /images/carousel/2019paper.jpg
     - image: /images/carousel/2021paper.jpg
     - image: /images/carousel/nlc_border.gif
 	- image: /images/carousel/SFN_2026.jpg
