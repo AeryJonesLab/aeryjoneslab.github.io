@@ -11,8 +11,8 @@ author_profile: true
 
 Two presentations, a protocol, and our first rotation student!
 * Emily presents a poster at the National Acaemdy of Sciences' Frontiers of Science Symposium.
-* Katie presents her first poster at SfN, poster LL7, on Sunday, November 15 8am-12pm.
-* Grace publishes version 1 of her [automated live-insect dispenser on protocols.io](https://www.protocols.io/view/automated-live-insect-dispenser-for-studying-prey-kpxpcvpmp).
+* Katie presents her first poster at SfN, poster LL7, on Sunday, November 15 8am-12pm. Congrats!
+* Grace publishes version 1 of her [automated live-insect dispenser on protocols.io](https://www.protocols.io/view/automated-live-insect-dispenser-for-studying-prey-kpxpcvpmp). Congrats!
 * Emily Thomas joins the lab as our first rotation student. Welcome!
 
 **October 2026**
