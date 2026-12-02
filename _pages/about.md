@@ -37,7 +37,7 @@ NINDS R00
 
 ![Logo of the Whitehall Foundation]({{ site.url }}{{ site.baseurl }}/images/Whitehall.jpg){: style="float: left; margin-right: 10px" }
 Whitehall Foundation
-<br><br><br><br><br><br>
+<br><br><br>
 
 ![Logo of NIH FIRST]({{ site.url }}{{ site.baseurl }}/images/first.jpg){: style="float: left; margin-right: 10px" }
 NIH Common Fund's FIRST grant
