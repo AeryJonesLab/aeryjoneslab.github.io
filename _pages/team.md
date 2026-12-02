@@ -26,6 +26,12 @@ Laboratory Research Assistant
 Postdoc
 <br><br><br><br><br><br>
 
+![Photo of Emily Thomas]({{ site.url }}{{ site.baseurl }}/images/team/EmilyThomas.jpeg){: style="height: 200px; float: left; margin-right: 10px" }
+**Emily Thomas**
+
+Rotation student
+<br><br><br><br><br><br>
+
 ![This could be you!]({{ site.url }}{{ site.baseurl }}/images/team/profile.png){: style="height: 200px; float: left; margin-right: 10px" }
 **We're recruiting!**
 

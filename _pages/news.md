@@ -7,6 +7,9 @@ author_profile: true
 
 {% include base_path %}
 
+**December 2026**
+* The lab is awarded its first external competitive funding, a Whitehall Foundation grant.
+
 **November 2026**
 
 Two presentations, a protocol, and our first rotation student!
