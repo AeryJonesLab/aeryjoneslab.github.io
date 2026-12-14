@@ -14,11 +14,11 @@ Due to the number of applications the lab receives, please show that you've read
 
 ## Lab Technician
 
-We're not currently recruiting technicians.
+We're not currently recruiting technicians. We will have openings for a technician in spring 2027. Check back here in April for an ad link.
 
 ## PhD Students
 
-The lab accepts students from the Neuroscience and Molecular Medicine graduate programs. Please email Emily to set up a meeting to discuss potential projects.
+The lab accepts students from the Neuroscience and Molecular Medicine graduate programs. For prospective students: once you are at the interview stage or accepted to the program, please email Emily to set up a meeting to discuss potential projects. For current students: email Emily anytime.
 
 ## Postdoc
 
